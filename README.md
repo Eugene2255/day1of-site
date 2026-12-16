@@ -7,4 +7,4 @@ Static GitHub Pages site for **Day 1 Of** (`com.day1of.day1off`), keeping the ma
 - Terms of Service: https://eugene2255.github.io/day1of-site/terms/
 - Open-Source Licenses: https://eugene2255.github.io/day1of-site/licenses/
 
-> Before store submission, update `support@day1of.app` to a monitored support email if needed.
+- Contact Email: `day1of.support@gmail.com`
